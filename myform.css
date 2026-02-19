@@ -1,0 +1,16 @@
+body{
+    background-color:white;
+    margin:0 auto
+}
+h1{
+    color: black;
+    text-align: center;
+}
+label{
+    color: rgb(228, 215, 130);
+    margin: 20px;
+}
+input{
+    color:yellowgreen;
+    margin: 20px;
+}
